@@ -1,0 +1,15 @@
+# AI Receptionist for Small Business
+
+> A practical guide to AI receptionists for small businesses — how they work, what they cost versus a human hire, and how to set one up. Published by [Kai Calls](https://kaicalls.com), an AI receptionist for small businesses.
+
+This site covers what an AI receptionist is and how it works, a real line-item cost comparison against a human receptionist, and a step-by-step setup walkthrough for going live in 15 minutes.
+
+## Guide
+
+- [AI Receptionist for Small Business: Everything You Need to Know in 2026](https://ai-receptionist-for-small-business.mintlify.app/ai-receptionist-guide): How AI receptionists work stage by stage, who benefits most, what they cost, the limitations to know, and an 8-point checklist for choosing a provider.
+- [AI Receptionist vs Human Receptionist: Real Cost Breakdown for 2026](https://ai-receptionist-for-small-business.mintlify.app/cost-breakdown): A line-item annual cost comparison — $43,200-$58,500/yr for a human hire vs. $2,400-$6,000/yr for AI — with salary data, hidden costs on both sides, and a side-by-side table.
+- [How to Set Up an AI Receptionist in 15 Minutes](https://ai-receptionist-for-small-business.mintlify.app/how-to-set-up): A step-by-step setup guide covering provider selection, phone numbers, greeting scripts, business hours, CRM integration, testing, and going live.
+
+## About Kai Calls
+
+Kai Calls is an AI receptionist that answers business calls 24/7, qualifies callers, books appointments, and routes information to the right person — so small businesses never miss a lead. Solo plans start at $69/mo. Learn more at [kaicalls.com](https://kaicalls.com).
