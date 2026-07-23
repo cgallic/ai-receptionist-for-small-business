@@ -28,3 +28,8 @@ If Connor wants a **custom domain** instead of the `mintlify.app` subdomain, tha
 ## Committing
 
 Check `git status` before committing — don't blindly `git add -A`.
+
+
+---
+
+*Built and maintained by [Connor Gallic](https://pr.linkedin.com/in/cgallic) — connect on LinkedIn.*
